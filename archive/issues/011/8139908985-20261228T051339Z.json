@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-12-28T05:26:41Z",
+  "source": "https://api.github.com/repos/hanxunyu/Stream3D-VLM/issues/comments/8139908985",
+  "issue": "https://github.com/hanxunyu/Stream3D-VLM/issues/11",
+  "id": 8139908985,
+  "html_url": "https://github.com/hanxunyu/Stream3D-VLM/issues/11#issuecomment-8139908985",
+  "created_at": "2026-12-28T05:10:26Z",
+  "updated_at": "2026-12-28T05:13:39Z",
+  "author": "hanxunyu",
+  "body_sha256": "0c9ab7a51218dee3d776968befa2ca3a45c1737bab83ce69b9efa7ffe7f44da1",
+  "body": "Thank you for following up, and we sincerely apologize for the confusion and concern caused by the previous response and the premature closure of this issue. I have now reopened this issue.\n\nSince this work was completed quite some time ago, we need some time to check the original training records, dataset versions, and experimental configurations.\n\nBased on my preliminary investigation, we may have mixed up the Forward question set when preparing and uploading the Stream3D-1M dataset and Stream3D-Bench. The publicly released Forward test questions may actually belong to the original training set, and we are currently verifying the original set of Forward questions used for evaluation in our experiments.\n\nI appreciate your findings and fully recognize the importance of the concerns you've raised. I temporarily took down the checkpoint, dataset, and benchmark to avoid further confusion while we verify and organize the exact versions used in our original experiments. We will make them publicly available again once the verification is complete.\n\nI sincerely apologize for not explaining this earlier. Thank you again for your patience and for bringing these concerns to our attention."
+}
